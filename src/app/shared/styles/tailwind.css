@@ -1,0 +1,26 @@
+/* Import Tailwind Base Layers */
+@import "tailwindcss";
+
+/* Enterprise Design Tokens Definition */
+:root {
+  --bg-app-ground: #f8fafc;
+  --bg-app-surface: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-color: #e2e8f0;
+}
+
+/* Dark Mode Overrides */
+.dark {
+  --bg-app-ground: #0b0f19;
+  --bg-app-surface: #111827;
+  --text-primary: #f9fafb;
+  --text-secondary: #9ca3af;
+  --border-color: #1f2937;
+}
+
+/* Responsive grid overrides */
+.grid-canvas {
+  display: grid;
+  gap: 1.5rem;
+}
